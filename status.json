@@ -4,9 +4,9 @@
   "last_run_note": "0 new listing(s) emailed this run.",
   "last_run_portal_status": {
     "century21": "ok",
-    "era": "error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.era.pt/comprar/moradias/porto\", waiting until \"domcontentloaded\"\n",
+    "era": "ok",
     "imovirtual": "ok",
     "remax": "ok"
   },
-  "last_run_utc": "2026-12-01T09:48:20Z"
+  "last_run_utc": "2026-12-01T10:05:18Z"
 }
